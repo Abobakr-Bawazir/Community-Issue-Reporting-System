@@ -14,7 +14,7 @@ The system provides two main roles:
 - Citizen: can submit reports and check status
 - Admin: can manage reports, assign departments, and update status
 
-## ⚙️ Technologies Used
+## Technologies Used
 - Java
 - JavaFX
 - File Handling
